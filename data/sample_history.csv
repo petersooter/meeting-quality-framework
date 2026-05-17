@@ -1,0 +1,15 @@
+account_name,score,rating,icon,scored_at,is_low_value
+Acme Corp,4,Good start,⚠️,2026-04-15,True
+Acme Corp,3,Good start,⚠️,2026-04-29,True
+Acme Corp,2,Good start,⚠️,2026-05-06,True
+Bright Systems,8,Still impressed,⚡,2026-04-18,False
+Bright Systems,7,Still impressed,⚡,2026-05-02,False
+Bright Systems,9,Still impressed,⚡,2026-05-09,False
+Bright Systems,8,Still impressed,⚡,2026-05-16,False
+Delta Logistics,5,Still impressed,⚡,2026-04-10,False
+Delta Logistics,3,Good start,⚠️,2026-04-24,True
+Delta Logistics,2,Good start,⚠️,2026-05-01,True
+Delta Logistics,1,Good start,⚠️,2026-05-08,True
+Granite Financial,8,Still impressed,⚡,2026-04-22,False
+Granite Financial,9,Still impressed,⚡,2026-05-06,False
+Granite Financial,10,You rock,⚡,2026-05-13,False

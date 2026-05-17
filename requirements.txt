@@ -1,0 +1,2 @@
+# No external dependencies required for core library.
+pytest>=7.0.0  # for running tests
